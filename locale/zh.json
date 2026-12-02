@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "GitHub 自动化",
+    "description": "为智能体提供 GitHub 工具:搜索仓库、读取仓库信息与 Issue/PR 页面、在会话工作区执行 git 操作(clone、分支创建/删除、合并、回滚),并通过本 bundle 挂载的官方 forge 注册表处理 Pull Request(状态、diff、评审、合并)。破坏性操作先请求用户确认,审批不可用时直接拒绝。API 请求发往 api.github.com(可配置);认证顺序:GITHUB_TOKEN 环境变量、已登录的 GitHub CLI(gh auth login)、匿名公开访问。停用插件即移除这些工具。"
+  }
+}

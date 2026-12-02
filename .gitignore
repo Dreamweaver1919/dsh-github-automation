@@ -1,0 +1,12 @@
+# dependencies
+node_modules/
+
+# editor and OS noise
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# logs and local test artifacts
+*.log
+*.local

@@ -1,0 +1,15 @@
+# Bundle patch for dsh-github-automation.
+# github-automation: the github_* tool suite and its safety gate.
+# forge / forge-github: the official forge registry the github_pr_* tools ride on.
+# The PR tools stay hidden when the forge service is absent.
+- insert:
+    - id: github-automation
+      name: 'dsh-github-automation'
+      config: {}
+    - id: forge
+      name: '@deepseek-ai/dsh-experimental-forge'
+    - id: forge-github
+      name: '@deepseek-ai/dsh-experimental-forge-github'
+      config:
+        hosts:
+          - github.com

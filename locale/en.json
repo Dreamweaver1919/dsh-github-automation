@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "GitHub automation",
+    "description": "GitHub tools for agents: search repositories, read repository metadata, read issue and pull request pages, run git operations in the session workspace (clone, branch create/delete, merge, rollback), and work with pull requests (checks, diff, review, merge) through the official forge registry mounted by this bundle. Destructive operations ask for confirmation first and are denied when approval is unavailable. API requests go to api.github.com or the configured base URL; authentication order: the GITHUB_TOKEN environment variable, a signed-in GitHub CLI (gh auth login), then anonymous public access. Disabling the plugin removes these tools."
+  }
+}

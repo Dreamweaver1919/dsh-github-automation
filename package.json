@@ -1,0 +1,51 @@
+{
+  "name": "dsh-github-automation",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Agent tools for GitHub operations: repository and issue reads, session-workspace git workflows (clone, branches, merge, rollback), and pull request checks/diff/review/merge through the official forge registry",
+  "license": "MIT",
+  "author": "Dreamweaver1919",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dreamweaver1919/dsh-github-automation.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Dreamweaver1919/dsh-github-automation/issues"
+  },
+  "homepage": "https://github.com/Dreamweaver1919/dsh-github-automation#readme",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "bundle",
+    "github",
+    "git",
+    "pull-request",
+    "agent-tools"
+  ],
+  "dependencies": {
+    "@deepseek-ai/dsh-tools": "0.2.2-rc.5",
+    "@deepseek-ai/schemastery": "3.19.0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
